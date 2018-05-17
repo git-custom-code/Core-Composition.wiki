@@ -1,3 +1,6 @@
+The lifetime of a service can be configured by using Lifetime.Transient, Lifetime.Singleton or Lifetime.Scoped as parameter for the **_Export_** attribute. These enumeration values map directly to lightinject's PerRequestLifetime, PerContainerLifetime and PerScopeLifetime.
+
+
 ### Lifetime.Transient
 Register a service with **_Lifetime.Transient_** if you want the service container to create a new instance every time you request the service ...
 ```csharp
