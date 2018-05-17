@@ -1,4 +1,3 @@
-# Conventions
 ## Types without interface
 If you add a plain **_Export_** attribute to a type that does not implement any interface ...
 ```csharp
