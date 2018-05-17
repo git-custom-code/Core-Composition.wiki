@@ -1,3 +1,7 @@
+In order to register a type at the service container, you can add one or more **_Export_** attributes at the class level.
+There is no need for using a separate **_ICompositionRoot_**, but if desired both variants can be mixed.
+
+
 ### Register a type once
 In order to register a service you can simply add an **_Export_** attribute to the type at the class level and specify the service type and lifetime ...
 ```csharp
