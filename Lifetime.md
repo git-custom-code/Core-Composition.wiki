@@ -1,4 +1,4 @@
-The lifetime of a service can be configured by using Lifetime.Transient, Lifetime.Singleton or Lifetime.Scoped as parameter for the **_Export_** attribute. These enumeration values map directly to lightinject's PerRequestLifetime, PerContainerLifetime and PerScopeLifetime.
+The lifetime of a service can be configured by using **_Lifetime.Transient_**, **_Lifetime.Singleton_** or **_Lifetime.Scoped_** as parameter for the **_Export_** attribute. These enumeration values map directly to lightinject's **_PerRequestLifetime_**, **_PerContainerLifetime_** and **_PerScopeLifetime_**.
 
 
 ### Lifetime.Transient
