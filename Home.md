@@ -1,7 +1,9 @@
 ### Table of contents
 
-[Conventions](https://github.com/git-custom-code/Core-Composition/wiki/Conventions)
+[Getting started](https://github.com/git-custom-code/Core-Composition/wiki/Register-Services)
 
-[Decorators](https://github.com/git-custom-code/Core-Composition/wiki/Decorators)
+[Control service lifetime](https://github.com/git-custom-code/Core-Composition/wiki/Lifetime)
 
-[Lifetime](https://github.com/git-custom-code/Core-Composition/wiki/Lifetime)
+[Use conventions](https://github.com/git-custom-code/Core-Composition/wiki/Conventions)
+
+[Add decorators](https://github.com/git-custom-code/Core-Composition/wiki/Decorators)
