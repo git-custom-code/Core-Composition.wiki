@@ -1,0 +1,1 @@
+[Getting Started](https://github.com/git-custom-code/Core-Composition/wiki/GettingStarted.md)
